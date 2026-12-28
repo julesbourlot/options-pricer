@@ -72,7 +72,7 @@ def theta(S, K, T, r, sigma):
 
 
 if __name__ == "__main__":
-    S, K, T, r, sigma = 107, 100, 1, 0.05, 0.2824
+    S, K, T, r, sigma = 105, 100, 1, 0.05, 0.20
     market_price = 13.85
     c = call_price(S, K, T, r, sigma)
     p = put_price(S, K, T, r, sigma)
